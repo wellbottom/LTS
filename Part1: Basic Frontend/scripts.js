@@ -29,6 +29,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const list = menu ? menu.querySelector('ul') : null;
     const sub_menu = document.getElementById('dropdown-submenu');
     const sub_list = sub_menu ? sub_menu.querySelector('ul') : null;
+
+    const area_select = document.getElementById('area-select');
+
     if (!menu) {
         console.warn('No element with id "dropdown-menu" found. Add a menu container with that id to render the menu items.');
         return;

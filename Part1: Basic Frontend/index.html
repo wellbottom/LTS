@@ -1,153 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>This is the projet that i've learned on</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <script defer src="scripts.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
+  </head>
 
-</head>
-
-<body>
-
-
+  <body>
     <header class="navbar">
-
-        <div class="navbar">
-            <div class="left-nav">
-
-                <!-- Drop down menu -->
-                <div>
-                    <div class="popup">
-                        <!-- The button -->
-                        <input type="checkbox">
-                        <div class="burger" tabindex="0" id="dropdown-trigger">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-                        <div class="dropdown-menu-group">
-                            <!-- The popup window  -->
-                            <div class="menu-wrapper">
-                                <div class="popup-window" id="dropdown-menu">
-                                    <ul id="dropdown-list">
-                                        <li>Choose a category</li>
-                                    </ul>
-                                </div>
-                            </div>
-
-                            <!-- The sub popup window  -->
-                            <div class="menu-wrapper">
-                                <div class="popup-window" id="dropdown-submenu">
-                                    <ul id="dropdown-sublist">
-                                        <li>Choose a sub-category</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
+      <div class="navbar">
+        <div class="left-nav">
+          <!-- Drop down menu -->
+          <div>
+            <div class="popup">
+              <!-- The button -->
+              <input type="checkbox" />
+              <div class="burger" tabindex="0" id="dropdown-trigger">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="dropdown-menu-group">
+                <!-- The popup window  -->
+                <div class="menu-wrapper">
+                  <div class="popup-window" id="dropdown-menu">
+                    <ul id="dropdown-list">
+                      <li>Choose a category</li>
+                    </ul>
+                  </div>
                 </div>
 
-                <button class="stolen_button">
-                    <img src="./assets/logo.png" alt="logo" class="logo_img">
-                </button>
-            </div>
-
-            <!-- middle -->
-            <div class="middle-nav">
-                <div class="nav-links">
-                    <a href="#"> Cho tot </a>
-                    <a href="#"> Xe co </a>
-                    <a href="#"> BDS </a>
-                    <a href="#"> Viec lam </a>
+                <!-- The sub popup window  -->
+                <div class="menu-wrapper">
+                  <div class="popup-window" id="dropdown-submenu">
+                    <ul id="dropdown-sublist">
+                      <li>Choose a sub-category</li>
+                    </ul>
+                  </div>
                 </div>
+              </div>
             </div>
-            <!-- right -->
+          </div>
 
-            <div class="right-nav">
-                <button class="stolen_button">
-                    Sell
-                </button>
-
-                <button
-                    class="bg-blue-950 text-blue-400 border border-blue-400 border-b-4 font-medium overflow-hidden relative px-4 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group">
-                    <span
-                        class="bg-blue-400 shadow-blue-400 absolute -top-[150%] left-0 inline-flex w-80 h-[5px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]"></span>
-                    Register
-                </button>
-
-            </div>
+          <button class="stolen_button">
+            <img src="./assets/logo.png" alt="logo" class="logo_img" />
+          </button>
         </div>
+
+        <!-- middle -->
+        <div class="middle-nav">
+          <div class="nav-links">
+            <a href="#"> Cho tot </a>
+            <a href="#"> Xe co </a>
+            <a href="#"> BDS </a>
+            <a href="#"> Viec lam </a>
+          </div>
+        </div>
+        <!-- right -->
+
+        <div class="right-nav">
+          <button class="stolen_button">Sell</button>
+
+          <button
+            class="bg-blue-950 text-blue-400 border border-blue-400 border-b-4 font-medium overflow-hidden relative px-4 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group"
+          >
+            <span
+              class="bg-blue-400 shadow-blue-400 absolute -top-[150%] left-0 inline-flex w-80 h-[5px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]"
+            ></span>
+            Register
+          </button>
+        </div>
+      </div>
     </header>
 
     <main>
-        <main class="main-wrapper">
-            <div class="text">
-                <h1 class="hidden md:block text-4xl mb-200 font-bold">
-                    Giá tốt, gần bạn, chốt nhanh!
-                </h1>
+      <main class="main-wrapper">
+        <div class="text">
+          <h1 class="hidden md:block text-4xl mb-200 font-bold">
+            Giá tốt, gần bạn, chốt nhanh!
+          </h1>
 
-                <h2 class="block md:hidden text-1xl">
-                    Giá tốt, chốt nhanh!
-                </h2>
+          <h2 class="block md:hidden text-1xl">Giá tốt, chốt nhanh!</h2>
+        </div>
+
+        <div class="search-box">
+          <!-- From Uiverse.io by Yaya12085 -->
+          <div class="bg-white p-4 rounded-lg w-full shadow-lg">
+            <div class="relative mt-2 text-gray-500 w-full">
+              <!-- LEFT SELECT -->
+              <div
+                class="absolute inset-y-0 left-3 my-auto h-6 flex items-center border-r pr-2"
+              >
+                <select class="bg-transparent outline-none">
+                  <option>All</option>
+                  <option>US</option>
+                  <option>ES</option>
+                  <option>MR</option>
+                </select>
+              </div>
+
+              <!-- INPUT -->
+              <input
+                type="text"
+                placeholder="Tim san pham"
+                class="w-full pl-[4.5rem] pr-3 py-2 appearance-none bg-transparent outline-none border focus:border-slate-600 shadow-sm rounded-lg"
+              />
+              <!-- RIGHT SELECT -->
+              <div>
+                <button class="stolen_button" id="area-select">
+                  <svg
+                    width="25px"
+                    height="25px"
+                    viewBox="0 0 16 16"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="yellow"
+                  >
+                    <path
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M3.37892 10.2236L8 16L12.6211 10.2236C13.5137 9.10788 14 7.72154 14 6.29266V6C14 2.68629 11.3137 0 8 0C4.68629 0 2 2.68629 2 6V6.29266C2 7.72154 2.4863 9.10788 3.37892 10.2236ZM8 8C9.10457 8 10 7.10457 10 6C10 4.89543 9.10457 4 8 4C6.89543 4 6 4.89543 6 6C6 7.10457 6.89543 8 8 8Z"
+                      fill="yellow "
+                    />
+                  </svg>
+
+                  <span> Area</span>
+                </button>
+
+                <button class="stolen_button">Search</button>
+              </div>
+              
             </div>
+          </div>
+        </div>
 
-            <div class="search-box">
-                <!-- From Uiverse.io by Yaya12085 -->
-                <div class="bg-white p-4 rounded-lg w-full shadow-lg">
-                    <div class="relative mt-2 text-gray-500 w-full">
-                        <!-- LEFT SELECT -->
-                        <div class="absolute inset-y-0 left-3 my-auto h-6 flex items-center border-r pr-2">
-                            <select class="bg-transparent outline-none">
-                                <option>All</option>
-                                <option>US</option>
-                                <option>ES</option>
-                                <option>MR</option>
-                            </select>
-                        </div>
-
-                        <!-- INPUT -->
-                        <input type="text" placeholder="Tim san pham" class="w-full pl-[4.5rem] pr-3 py-2
-                        appearance-none bg-transparent outline-none
-                        border focus:border-slate-600
-                        shadow-sm rounded-lg">
-                        <!-- RIGHT SELECT -->
-                        <div >
-                            <button class="stolen_button">
-                                <svg>
-                                    
-                                </svg>
-                                <span>
-                                    Pick an area
-                                </span>
-                                <svg>
-
-                                </svg>
-                            </button>
-
-                            <button class="stolen_button">
-                                Search
-                            </button>
-                        </div>
-                    </div>
-
-
-                </div>
+        <div class="area-search-box">
+            <div>
+                Area
             </div>
+            <div>
+                <select name="area" id="area-select">
+                    <option value="all">All Areas</option>
+                    <option value="hanoi">Hanoi</option>
+                    <option value="hcm">Ho Chi Minh City</option>
+                </select>
+            </div>
+            <div>
+                <select name="sub-area" id="sub-area-select">
+                    <option value="all">All Areas</option>
+                    <option value="hanoi">Hanoi</option>
+                    <option value="hcm">Ho Chi Minh City</option>
+                </select>
+            </div>
+            <button class="apply-btn">
+                Apply
+            </button>
 
+        </div>
 
-        </main>
+      </main>
     </main>
     <footer>
-        <h1>This is the footer part</h1>
-        <a>Usually credentials are placed here</a>
+      <h1>This is the footer part</h1>
+      <a>Usually credentials are placed here</a>
     </footer>
-
-
-</body>
-
+  </body>
 </html>
